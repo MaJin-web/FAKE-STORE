@@ -1,0 +1,93 @@
+/*reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+/* CLASSES FLEX BOX */
+
+
+/*CLASSES DE LARGEURS */
+
+
+/* COMPONSANTS */
+
+.flex {
+display:flex;
+flex-wrap:wrap;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.bgHero{
+    background-color: gray;
+}
+
+.header{
+    justify-content: center;
+}
+
+.align-center {
+align-items:center;
+}
+
+.container{
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.carte{
+    width: 40%;
+    background-color: hotpink;
+    border-radius: 20px;
+    padding: 5px 15px;
+    margin-top: 30px;
+    margin-bottom: 80px;
+    justify-content: space-around;
+
+}
+
+
+.margin-top-20{
+    margin-top: 20px;
+}
+
+
+.margin-bottom-20{
+    margin-bottom: 20px;
+
+}
+
+.space-around{
+    justify-content: space-around;
+}
+
+#masection{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: auto;
+}
+
+.spaceBetween{
+    justify-content: space-between;
+}
+
+
+.image{
+    width: 40%;
+}
+
+
+
+/*GENERIQUES */
+
+
+/* HEADER */
+
+
+/* HERO */
