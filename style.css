@@ -9,7 +9,10 @@
 /* CLASSES FLEX BOX */
 
 
+
 /*CLASSES DE LARGEURS */
+
+
 
 
 /* COMPONSANTS */
@@ -17,6 +20,18 @@
 .flex {
 display:flex;
 flex-wrap:wrap;
+}
+
+.w-33{
+    width: 33%;
+}
+
+.w-20{
+    width: 20%;
+}
+
+.w-48{
+    width: 48%;
 }
 
 .w-100 {
@@ -27,8 +42,35 @@ flex-wrap:wrap;
     background-color: gray;
 }
 
-.header{
-    justify-content: center;
+header{
+   width: 90%;
+   margin: auto;
+   margin-bottom: 30px;
+   padding: 10px 0px;
+   background-color: white;
+}
+
+.sticky{
+    position: sticky;
+    left: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+.top-0{
+    top: 0px;
+}
+
+.top-50{
+    margin-top: 50px;
+}
+
+.baniere-hero{
+     height: 300px;
+    border-radius: 20px;
+    background-size: cover;
 }
 
 .align-center {
@@ -36,9 +78,10 @@ align-items:center;
 }
 
 .container{
-    max-width: 1000px;
+    max-width: 1200px;
     margin-left: auto;
     margin-right: auto;
+    width: 100%;
 }
 
 .carte{
@@ -50,6 +93,20 @@ align-items:center;
     margin-bottom: 80px;
     justify-content: space-around;
 
+}
+
+.card {
+    background-color: #f3f3f3;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.input{
+    width: 25%;
+    padding: 10px 10px;
+    border-radius: 10px;
+     border: solid 2px black;
 }
 
 
@@ -73,7 +130,7 @@ align-items:center;
     margin-top: auto;
 }
 
-.spaceBetween{
+.space-between {
     justify-content: space-between;
 }
 
@@ -81,7 +138,6 @@ align-items:center;
 .image{
     width: 40%;
 }
-
 
 
 /*GENERIQUES */

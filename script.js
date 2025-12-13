@@ -43,7 +43,7 @@ function afficherProduits(tabProduits) {
 
         tabProduits.forEach(produit => {
             document.getElementById("masection").innerHTML +=
-`<div class="carte"> 
+`<div class="card flex space-between w-33 align-center margin-top-20"> 
         <img src = "${produit.image}" alt="" class="image">
         <h2>${produit.title}</h2>
         <p>${produit.price}ans</p>
@@ -51,6 +51,8 @@ function afficherProduits(tabProduits) {
         <p>${produit.category}</p>
         
 </div> `
+
+
         })
     }
 
